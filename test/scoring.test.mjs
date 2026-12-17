@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { scorePhoto, measurePixels, rankReports, FACTORS, reportText } from '../public/scoring.js';
+const metrics={width:1000,height:1200,sharpness:300,highlightClipFraction:0};
+const checks={clarity:'good',lighting:'good',framing:'good',visibility:'good',background:'good',safety:'clear',authenticity:'yes'};
+test('weights sum to 100 and perfect presentation is 10',()=>{assert.equal(Object.values(FACTORS).reduce((a,b)=>a+b),100);assert.equal(scorePhoto(metrics,checks).score,10);});
+test('safety overrides a high numeric score',()=>{const r=scorePhoto(metrics,{...checks,safety:'flagged'});assert.equal(r.verdict,'Do not use this photo');assert.equal(r.eligibleForRanking,false);});
+test('unknown authenticity cannot receive a publish recommendation',()=>{const r=scorePhoto(metrics,{...checks,authenticity:'unknown'});assert.equal(r.verdict,'Review before using');assert.equal(r.eligibleForRanking,false);});
+test('low resolution lowers score and has an actionable tip',()=>{const r=scorePhoto({...metrics,width:200,height:200},checks);assert.ok(r.score<9);assert.match(r.improvements.join(' '),/original camera file/);});
+test('poor visibility cannot be a suitable main photo',()=>assert.equal(scorePhoto(metrics,{...checks,visibility:'poor'}).verdict,'Choose another main photo'));
+test('incomplete human checks are not silently guessed',()=>assert.throws(()=>scorePhoto(metrics,{}),/Complete/));
+test('unsupported values rejected',()=>assert.throws(()=>scorePhoto(metrics,{...checks,safety:'probably'}),/safety/));
+test('changing sensitive traits cannot affect score',()=>assert.equal(scorePhoto(metrics,{...checks,gender:'anything',skinTone:'anything',age:99}).score,scorePhoto(metrics,checks).score));
+test('blur/clipping measurements have bounded effect and finite score',()=>{const r=scorePhoto({...metrics,sharpness:0,highlightClipFraction:1},checks);assert.equal(r.score,9);assert.ok(Number.isFinite(r.score));});
+test('uniform pixels produce zero sharpness',()=>{const data=new Uint8ClampedArray(8*8*4).fill(120);for(let i=3;i<data.length;i+=4)data[i]=255;assert.equal(measurePixels({data,width:8,height:8}).sharpness,0);});
+test('malformed image buffers rejected',()=>assert.throws(()=>measurePixels({data:[],width:4,height:4}),/Invalid/));
+test('ranking sorts eligible photos, handles ties, excludes flagged',()=>{const a={...scorePhoto(metrics,checks),name:'A'};const b={...a,name:'B'};const bad={...a,name:'C',eligibleForRanking:false};assert.deepEqual(rankReports([bad,b,a]).map(r=>[r.name,r.rank]),[['B',1],['A',1],['C',null]]);});
+test('report includes reasons, guidance and source limitations',()=>{const t=reportText({...scorePhoto({...metrics,width:200},checks),name:'local.png'});assert.match(t,/WHY THIS SCORE/);assert.match(t,/HOW TO IMPROVE/);assert.match(t,/reviewer/);assert.match(t,/not attractiveness/);});
