@@ -1,0 +1,282 @@
+{
+  "reports": [
+    {
+      "version": "1.0.0",
+      "score": 10,
+      "verdict": "Suitable as a main photo",
+      "hardBlock": false,
+      "review": false,
+      "eligibleForRanking": true,
+      "factors": [
+        {
+          "key": "clarity",
+          "points": 24.8,
+          "maximum": 25,
+          "source": "reviewer check + low-weight image heuristic",
+          "reason": "Subject detail is clear in the reviewer check.",
+          "improvement": "Retake with a steady camera, clean lens and focus on the subject; inspect the full-size image."
+        },
+        {
+          "key": "lighting",
+          "points": 20,
+          "maximum": 20,
+          "source": "reviewer check + low-weight image heuristic",
+          "reason": "The subject is evenly lit in the reviewer check.",
+          "improvement": "Face soft window light or open shade; avoid a bright light source directly behind the subject."
+        },
+        {
+          "key": "resolution",
+          "points": 15,
+          "maximum": 15,
+          "source": "measured dimensions",
+          "reason": "800 x 1000 pixels; shorter side 800px.",
+          "improvement": "Use the original camera file, ideally at least 800 pixels on the shorter side; do not upscale a screenshot."
+        },
+        {
+          "key": "framing",
+          "points": 15,
+          "maximum": 15,
+          "source": "reviewer check",
+          "reason": "The subject has comfortable headroom and a useful crop.",
+          "improvement": "Try a vertical head-and-shoulders crop with headroom. Keep essential detail inside the centre crop."
+        },
+        {
+          "key": "visibility",
+          "points": 20,
+          "maximum": 20,
+          "source": "reviewer check",
+          "reason": "A solo subject is clearly visible.",
+          "improvement": "Choose an unambiguous solo photo. If comfortable, use another picture with fewer occlusions; no identity verification is required."
+        },
+        {
+          "key": "background",
+          "points": 5,
+          "maximum": 5,
+          "source": "reviewer check",
+          "reason": "The background supports a clear subject.",
+          "improvement": "Move to a simpler background or change the angle so clutter does not overlap the subject."
+        }
+      ],
+      "improvements": [],
+      "projection": "Keep the original and recheck any crop or edit.",
+      "metrics": {
+        "width": 800,
+        "height": 1000,
+        "sharpness": 241.02,
+        "highlightClipFraction": 0,
+        "transparentFraction": 0
+      },
+      "checks": {
+        "clarity": "good",
+        "lighting": "good",
+        "framing": "good",
+        "visibility": "good",
+        "background": "good",
+        "authenticity": "yes",
+        "safety": "clear"
+      },
+      "limitations": [
+        "This is a transparent photo-presentation rubric, not attractiveness, personality or predicted likes.",
+        "Semantic checks are supplied by the reviewer, not automatically detected by a model.",
+        "No identity, age, gender, ethnicity, health or other sensitive attributes are inferred.",
+        "Sharpness and clipping are approximate. Skin tone, expression, eye contact, disability, assistive devices and cultural dress are not scored.",
+        "Authenticity, recency and safety are not provable from pixels. This is not production moderation."
+      ],
+      "name": "test-fixture-clear.png",
+      "fixture": true
+    },
+    {
+      "version": "1.0.0",
+      "score": 8.7,
+      "verdict": "Suitable as a main photo",
+      "hardBlock": false,
+      "review": false,
+      "eligibleForRanking": true,
+      "factors": [
+        {
+          "key": "clarity",
+          "points": 12.5,
+          "maximum": 25,
+          "source": "reviewer check + low-weight image heuristic",
+          "reason": "Some subject detail is soft.",
+          "improvement": "Retake with a steady camera, clean lens and focus on the subject; inspect the full-size image."
+        },
+        {
+          "key": "lighting",
+          "points": 20,
+          "maximum": 20,
+          "source": "reviewer check + low-weight image heuristic",
+          "reason": "The subject is evenly lit in the reviewer check.",
+          "improvement": "Face soft window light or open shade; avoid a bright light source directly behind the subject."
+        },
+        {
+          "key": "resolution",
+          "points": 15,
+          "maximum": 15,
+          "source": "measured dimensions",
+          "reason": "800 x 1000 pixels; shorter side 800px.",
+          "improvement": "Use the original camera file, ideally at least 800 pixels on the shorter side; do not upscale a screenshot."
+        },
+        {
+          "key": "framing",
+          "points": 15,
+          "maximum": 15,
+          "source": "reviewer check",
+          "reason": "The subject has comfortable headroom and a useful crop.",
+          "improvement": "Try a vertical head-and-shoulders crop with headroom. Keep essential detail inside the centre crop."
+        },
+        {
+          "key": "visibility",
+          "points": 20,
+          "maximum": 20,
+          "source": "reviewer check",
+          "reason": "A solo subject is clearly visible.",
+          "improvement": "Choose an unambiguous solo photo. If comfortable, use another picture with fewer occlusions; no identity verification is required."
+        },
+        {
+          "key": "background",
+          "points": 5,
+          "maximum": 5,
+          "source": "reviewer check",
+          "reason": "The background supports a clear subject.",
+          "improvement": "Move to a simpler background or change the angle so clutter does not overlap the subject."
+        }
+      ],
+      "improvements": [
+        "Retake with a steady camera, clean lens and focus on the subject; inspect the full-size image."
+      ],
+      "projection": "Keep the original and recheck any crop or edit.",
+      "metrics": {
+        "width": 800,
+        "height": 1000,
+        "sharpness": 0.75,
+        "highlightClipFraction": 0,
+        "transparentFraction": 0
+      },
+      "checks": {
+        "clarity": "partial",
+        "lighting": "good",
+        "framing": "good",
+        "visibility": "good",
+        "background": "good",
+        "authenticity": "yes",
+        "safety": "clear"
+      },
+      "limitations": [
+        "This is a transparent photo-presentation rubric, not attractiveness, personality or predicted likes.",
+        "Semantic checks are supplied by the reviewer, not automatically detected by a model.",
+        "No identity, age, gender, ethnicity, health or other sensitive attributes are inferred.",
+        "Sharpness and clipping are approximate. Skin tone, expression, eye contact, disability, assistive devices and cultural dress are not scored.",
+        "Authenticity, recency and safety are not provable from pixels. This is not production moderation."
+      ],
+      "name": "test-fixture-soft.png",
+      "fixture": true
+    },
+    {
+      "version": "1.0.0",
+      "score": 4.7,
+      "verdict": "Choose another main photo",
+      "hardBlock": false,
+      "review": false,
+      "eligibleForRanking": true,
+      "factors": [
+        {
+          "key": "clarity",
+          "points": 5,
+          "maximum": 25,
+          "source": "reviewer check + low-weight image heuristic",
+          "reason": "Important subject detail is not clear.",
+          "improvement": "Retake with a steady camera, clean lens and focus on the subject; inspect the full-size image."
+        },
+        {
+          "key": "lighting",
+          "points": 3,
+          "maximum": 20,
+          "source": "reviewer check + low-weight image heuristic",
+          "reason": "Lighting makes the subject difficult to see.",
+          "improvement": "Face soft window light or open shade; avoid a bright light source directly behind the subject."
+        },
+        {
+          "key": "resolution",
+          "points": 15,
+          "maximum": 15,
+          "source": "measured dimensions",
+          "reason": "800 x 1000 pixels; shorter side 800px.",
+          "improvement": "Use the original camera file, ideally at least 800 pixels on the shorter side; do not upscale a screenshot."
+        },
+        {
+          "key": "framing",
+          "points": 15,
+          "maximum": 15,
+          "source": "reviewer check",
+          "reason": "The subject has comfortable headroom and a useful crop.",
+          "improvement": "Try a vertical head-and-shoulders crop with headroom. Keep essential detail inside the centre crop."
+        },
+        {
+          "key": "visibility",
+          "points": 4,
+          "maximum": 20,
+          "source": "reviewer check",
+          "reason": "The subject is hidden or not distinguishable in a group.",
+          "improvement": "Choose an unambiguous solo photo. If comfortable, use another picture with fewer occlusions; no identity verification is required."
+        },
+        {
+          "key": "background",
+          "points": 5,
+          "maximum": 5,
+          "source": "reviewer check",
+          "reason": "The background supports a clear subject.",
+          "improvement": "Move to a simpler background or change the angle so clutter does not overlap the subject."
+        }
+      ],
+      "improvements": [
+        "Retake with a steady camera, clean lens and focus on the subject; inspect the full-size image.",
+        "Face soft window light or open shade; avoid a bright light source directly behind the subject.",
+        "Choose an unambiguous solo photo. If comfortable, use another picture with fewer occlusions; no identity verification is required."
+      ],
+      "projection": "Address the largest point losses first. An 8/10 rubric score is a target, not a promised outcome or match probability.",
+      "metrics": {
+        "width": 800,
+        "height": 1000,
+        "sharpness": 2.04,
+        "highlightClipFraction": 0.6725990853658537,
+        "transparentFraction": 0
+      },
+      "checks": {
+        "clarity": "poor",
+        "lighting": "poor",
+        "framing": "good",
+        "visibility": "poor",
+        "background": "good",
+        "authenticity": "yes",
+        "safety": "clear"
+      },
+      "limitations": [
+        "This is a transparent photo-presentation rubric, not attractiveness, personality or predicted likes.",
+        "Semantic checks are supplied by the reviewer, not automatically detected by a model.",
+        "No identity, age, gender, ethnicity, health or other sensitive attributes are inferred.",
+        "Sharpness and clipping are approximate. Skin tone, expression, eye contact, disability, assistive devices and cultural dress are not scored.",
+        "Authenticity, recency and safety are not provable from pixels. This is not production moderation."
+      ],
+      "name": "test-fixture-overexposed.png",
+      "fixture": true
+    }
+  ],
+  "comparison": [
+    {
+      "name": "test-fixture-clear.png",
+      "score": 10,
+      "rank": 1
+    },
+    {
+      "name": "test-fixture-soft.png",
+      "score": 8.7,
+      "rank": 2
+    },
+    {
+      "name": "test-fixture-overexposed.png",
+      "score": 4.7,
+      "rank": 3
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+DatePe | Photo presentation report
+File: test-fixture-clear.png
+Verdict: Suitable as a main photo
+Photo-quality rating: 10/10 (not attractiveness or predicted likes)
+
+WHY THIS SCORE
+clarity: 24.8/25 - Subject detail is clear in the reviewer check. [reviewer check + low-weight image heuristic]
+lighting: 20/20 - The subject is evenly lit in the reviewer check. [reviewer check + low-weight image heuristic]
+resolution: 15/15 - 800 x 1000 pixels; shorter side 800px. [measured dimensions]
+framing: 15/15 - The subject has comfortable headroom and a useful crop. [reviewer check]
+visibility: 20/20 - A solo subject is clearly visible. [reviewer check]
+background: 5/5 - The background supports a clear subject. [reviewer check]
+
+HOW TO IMPROVE
+No major deductions. Recheck the original at full size.
+Keep the original and recheck any crop or edit.
+
+LIMITATIONS
+This is a transparent photo-presentation rubric, not attractiveness, personality or predicted likes.
+Semantic checks are supplied by the reviewer, not automatically detected by a model.
+No identity, age, gender, ethnicity, health or other sensitive attributes are inferred.
+Sharpness and clipping are approximate. Skin tone, expression, eye contact, disability, assistive devices and cultural dress are not scored.
+Authenticity, recency and safety are not provable from pixels. This is not production moderation.
+
+----------------
+
+DatePe | Photo presentation report
+File: test-fixture-soft.png
+Verdict: Suitable as a main photo
+Photo-quality rating: 8.7/10 (not attractiveness or predicted likes)
+
+WHY THIS SCORE
+clarity: 12.5/25 - Some subject detail is soft. [reviewer check + low-weight image heuristic]
+lighting: 20/20 - The subject is evenly lit in the reviewer check. [reviewer check + low-weight image heuristic]
+resolution: 15/15 - 800 x 1000 pixels; shorter side 800px. [measured dimensions]
+framing: 15/15 - The subject has comfortable headroom and a useful crop. [reviewer check]
+visibility: 20/20 - A solo subject is clearly visible. [reviewer check]
+background: 5/5 - The background supports a clear subject. [reviewer check]
+
+HOW TO IMPROVE
+Retake with a steady camera, clean lens and focus on the subject; inspect the full-size image.
+Keep the original and recheck any crop or edit.
+
+LIMITATIONS
+This is a transparent photo-presentation rubric, not attractiveness, personality or predicted likes.
+Semantic checks are supplied by the reviewer, not automatically detected by a model.
+No identity, age, gender, ethnicity, health or other sensitive attributes are inferred.
+Sharpness and clipping are approximate. Skin tone, expression, eye contact, disability, assistive devices and cultural dress are not scored.
+Authenticity, recency and safety are not provable from pixels. This is not production moderation.
+
+----------------
+
+DatePe | Photo presentation report
+File: test-fixture-overexposed.png
+Verdict: Choose another main photo
+Photo-quality rating: 4.7/10 (not attractiveness or predicted likes)
+
+WHY THIS SCORE
+clarity: 5/25 - Important subject detail is not clear. [reviewer check + low-weight image heuristic]
+lighting: 3/20 - Lighting makes the subject difficult to see. [reviewer check + low-weight image heuristic]
+resolution: 15/15 - 800 x 1000 pixels; shorter side 800px. [measured dimensions]
+framing: 15/15 - The subject has comfortable headroom and a useful crop. [reviewer check]
+visibility: 4/20 - The subject is hidden or not distinguishable in a group. [reviewer check]
+background: 5/5 - The background supports a clear subject. [reviewer check]
+
+HOW TO IMPROVE
+Retake with a steady camera, clean lens and focus on the subject; inspect the full-size image.
+Face soft window light or open shade; avoid a bright light source directly behind the subject.
+Choose an unambiguous solo photo. If comfortable, use another picture with fewer occlusions; no identity verification is required.
+Address the largest point losses first. An 8/10 rubric score is a target, not a promised outcome or match probability.
+
+LIMITATIONS
+This is a transparent photo-presentation rubric, not attractiveness, personality or predicted likes.
+Semantic checks are supplied by the reviewer, not automatically detected by a model.
+No identity, age, gender, ethnicity, health or other sensitive attributes are inferred.
+Sharpness and clipping are approximate. Skin tone, expression, eye contact, disability, assistive devices and cultural dress are not scored.
+Authenticity, recency and safety are not provable from pixels. This is not production moderation.
