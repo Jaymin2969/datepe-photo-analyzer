@@ -1,0 +1,320 @@
+{
+  "reports": [
+    {
+      "version": "2.0.0",
+      "score": 9.1,
+      "verdict": "Review before using",
+      "hardBlock": false,
+      "review": true,
+      "eligibleForRanking": false,
+      "factors": [
+        {
+          "key": "clarity",
+          "points": 25,
+          "maximum": 25,
+          "source": "local pixels + explicit heuristic",
+          "reason": "Detected face patch, normalized detail 0.462. Lower detail can indicate blur; texture, noise and editing can fool this heuristic.",
+          "improvement": "Retake with a steady camera and focus on the subject. Inspect the original; do not sharpen or upscale just to raise this heuristic."
+        },
+        {
+          "key": "lighting",
+          "points": 14.7,
+          "maximum": 15,
+          "source": "local pixels + explicit heuristic",
+          "reason": "Subject patch: 0% clipped highlights, 1% near-black pixels. Average brightness and skin tone are not scored.",
+          "improvement": "Try soft window light or open shade to retain detail; avoid clipped highlights and crushed shadows."
+        },
+        {
+          "key": "resolution",
+          "points": 8.9,
+          "maximum": 15,
+          "source": "local pixels + explicit heuristic",
+          "reason": "512 x 512px; detected face about 95px on its shorter side. Upscaling cannot restore detail.",
+          "improvement": "Use the original camera file and move closer if the face is very small. Aim for at least 600px on the image short side and 160px across the face."
+        },
+        {
+          "key": "framing",
+          "points": 20,
+          "maximum": 20,
+          "source": "local face detector + geometry rules",
+          "reason": "Face box is 19% of image height, with 16% top margin and 100% inside the frame. Hair, headwear and full head boundaries are not detected.",
+          "improvement": "Try a head-and-shoulders crop with breathing room above and beside the head. Preview the final platform crop."
+        },
+        {
+          "key": "visibility",
+          "points": 20,
+          "maximum": 20,
+          "source": "local face detector + geometry rules",
+          "reason": "1 face region(s) detected; strongest confidence 92%. Confidence is not proof of unobstructed eyes, identity or safety.",
+          "improvement": "Use an unambiguous solo picture for the main photo. Inspect occlusions yourself; the detector does not classify sunglasses or verify identity."
+        },
+        {
+          "key": "background",
+          "points": 2.1,
+          "maximum": 5,
+          "source": "local pixels + explicit heuristic",
+          "reason": "Non-face edge density 41%. Low-weight texture proxy only; it does not understand objects or judge places.",
+          "improvement": "If detail competes with the subject, try a simpler background or different angle. This is optional presentation advice."
+        }
+      ],
+      "improvements": [
+        "Review detection and unknown safety or recency/permission checks. A missing detection is not a fact about the person.",
+        "Use the original camera file and move closer if the face is very small. Aim for at least 600px on the image short side and 160px across the face.",
+        "If detail competes with the subject, try a simpler background or different angle. This is optional presentation advice."
+      ],
+      "projection": "Address the largest measured losses first, then rerun. This experimental rubric is not calibrated to likes and cannot promise a score or dating outcome.",
+      "metrics": {
+        "width": 512,
+        "height": 512,
+        "sharpness": 1186.532,
+        "normalizedDetail": 0.462,
+        "contrast": 2569.679,
+        "highlightClipFraction": 0.000244140625,
+        "blackClipFraction": 0.010986328125,
+        "face": {
+          "x": 0.345703125,
+          "y": 0.16015625,
+          "width": 0.185546875,
+          "height": 0.185546875,
+          "confidence": 0.9217386841773987,
+          "visibleFraction": 1
+        },
+        "faceCount": 1,
+        "modelStatus": "ready",
+        "model": "BlazeFace short-range float16 v1 / MediaPipe Tasks Vision 1.4.0",
+        "patchSize": 64,
+        "backgroundEdgeDensity": 0.4081081081081081
+      },
+      "checks": {
+        "authenticity": "unknown",
+        "safety": "clear"
+      },
+      "limitations": [
+        "Photo quality only, never attractiveness, identity, personality or predicted likes.",
+        "Local BlazeFace detection locates face boxes and six keypoints; no embeddings, recognition, identity matching or sensitive attributes.",
+        "Safety, authenticity, recency, consent, sunglasses and other occlusions need human review. Expression and eye contact are not scored.",
+        "Clipping, normalized sharpness, crop and edge-density thresholds are design assumptions, not demographically validated measurements.",
+        "Detection errors, noise, textured scenes and editing affect scores. A small reference regression is not an accuracy or fairness study."
+      ],
+      "name": "reference-original.png",
+      "fixture": true
+    },
+    {
+      "version": "2.0.0",
+      "score": 6.6,
+      "verdict": "Review before using",
+      "hardBlock": false,
+      "review": true,
+      "eligibleForRanking": false,
+      "factors": [
+        {
+          "key": "clarity",
+          "points": 0,
+          "maximum": 25,
+          "source": "local pixels + explicit heuristic",
+          "reason": "Detected face patch, normalized detail 0.022. Lower detail can indicate blur; texture, noise and editing can fool this heuristic.",
+          "improvement": "Retake with a steady camera and focus on the subject. Inspect the original; do not sharpen or upscale just to raise this heuristic."
+        },
+        {
+          "key": "lighting",
+          "points": 14.9,
+          "maximum": 15,
+          "source": "local pixels + explicit heuristic",
+          "reason": "Subject patch: 0% clipped highlights, 0% near-black pixels. Average brightness and skin tone are not scored.",
+          "improvement": "Try soft window light or open shade to retain detail; avoid clipped highlights and crushed shadows."
+        },
+        {
+          "key": "resolution",
+          "points": 9,
+          "maximum": 15,
+          "source": "local pixels + explicit heuristic",
+          "reason": "512 x 512px; detected face about 96px on its shorter side. Upscaling cannot restore detail.",
+          "improvement": "Use the original camera file and move closer if the face is very small. Aim for at least 600px on the image short side and 160px across the face."
+        },
+        {
+          "key": "framing",
+          "points": 20,
+          "maximum": 20,
+          "source": "local face detector + geometry rules",
+          "reason": "Face box is 19% of image height, with 16% top margin and 100% inside the frame. Hair, headwear and full head boundaries are not detected.",
+          "improvement": "Try a head-and-shoulders crop with breathing room above and beside the head. Preview the final platform crop."
+        },
+        {
+          "key": "visibility",
+          "points": 20,
+          "maximum": 20,
+          "source": "local face detector + geometry rules",
+          "reason": "1 face region(s) detected; strongest confidence 91%. Confidence is not proof of unobstructed eyes, identity or safety.",
+          "improvement": "Use an unambiguous solo picture for the main photo. Inspect occlusions yourself; the detector does not classify sunglasses or verify identity."
+        },
+        {
+          "key": "background",
+          "points": 2.5,
+          "maximum": 5,
+          "source": "local pixels + explicit heuristic",
+          "reason": "Non-face edge density 37%. Low-weight texture proxy only; it does not understand objects or judge places.",
+          "improvement": "If detail competes with the subject, try a simpler background or different angle. This is optional presentation advice."
+        }
+      ],
+      "improvements": [
+        "Review detection and unknown safety or recency/permission checks. A missing detection is not a fact about the person.",
+        "Retake with a steady camera and focus on the subject. Inspect the original; do not sharpen or upscale just to raise this heuristic.",
+        "Use the original camera file and move closer if the face is very small. Aim for at least 600px on the image short side and 160px across the face.",
+        "If detail competes with the subject, try a simpler background or different angle. This is optional presentation advice."
+      ],
+      "projection": "Address the largest measured losses first, then rerun. This experimental rubric is not calibrated to likes and cannot promise a score or dating outcome.",
+      "metrics": {
+        "width": 512,
+        "height": 512,
+        "sharpness": 48.702,
+        "normalizedDetail": 0.022,
+        "contrast": 2190.528,
+        "highlightClipFraction": 0,
+        "blackClipFraction": 0.00390625,
+        "face": {
+          "x": 0.345703125,
+          "y": 0.158203125,
+          "width": 0.1875,
+          "height": 0.1875,
+          "confidence": 0.9140956401824951,
+          "visibleFraction": 1
+        },
+        "faceCount": 1,
+        "modelStatus": "ready",
+        "model": "BlazeFace short-range float16 v1 / MediaPipe Tasks Vision 1.4.0",
+        "patchSize": 64,
+        "backgroundEdgeDensity": 0.37216216216216214
+      },
+      "checks": {
+        "authenticity": "unknown",
+        "safety": "clear"
+      },
+      "limitations": [
+        "Photo quality only, never attractiveness, identity, personality or predicted likes.",
+        "Local BlazeFace detection locates face boxes and six keypoints; no embeddings, recognition, identity matching or sensitive attributes.",
+        "Safety, authenticity, recency, consent, sunglasses and other occlusions need human review. Expression and eye contact are not scored.",
+        "Clipping, normalized sharpness, crop and edge-density thresholds are design assumptions, not demographically validated measurements.",
+        "Detection errors, noise, textured scenes and editing affect scores. A small reference regression is not an accuracy or fairness study."
+      ],
+      "name": "reference-blurred.png",
+      "fixture": true
+    },
+    {
+      "version": "2.0.0",
+      "score": 7.5,
+      "verdict": "Review before using",
+      "hardBlock": false,
+      "review": true,
+      "eligibleForRanking": false,
+      "factors": [
+        {
+          "key": "clarity",
+          "points": 25,
+          "maximum": 25,
+          "source": "local pixels + explicit heuristic",
+          "reason": "Detected face patch, normalized detail 0.496. Lower detail can indicate blur; texture, noise and editing can fool this heuristic.",
+          "improvement": "Retake with a steady camera and focus on the subject. Inspect the original; do not sharpen or upscale just to raise this heuristic."
+        },
+        {
+          "key": "lighting",
+          "points": 0,
+          "maximum": 15,
+          "source": "local pixels + explicit heuristic",
+          "reason": "Subject patch: 51% clipped highlights, 1% near-black pixels. Average brightness and skin tone are not scored.",
+          "improvement": "Try soft window light or open shade to retain detail; avoid clipped highlights and crushed shadows."
+        },
+        {
+          "key": "resolution",
+          "points": 8.7,
+          "maximum": 15,
+          "source": "local pixels + explicit heuristic",
+          "reason": "512 x 512px; detected face about 93px on its shorter side. Upscaling cannot restore detail.",
+          "improvement": "Use the original camera file and move closer if the face is very small. Aim for at least 600px on the image short side and 160px across the face."
+        },
+        {
+          "key": "framing",
+          "points": 20,
+          "maximum": 20,
+          "source": "local face detector + geometry rules",
+          "reason": "Face box is 18% of image height, with 15% top margin and 100% inside the frame. Hair, headwear and full head boundaries are not detected.",
+          "improvement": "Try a head-and-shoulders crop with breathing room above and beside the head. Preview the final platform crop."
+        },
+        {
+          "key": "visibility",
+          "points": 20,
+          "maximum": 20,
+          "source": "local face detector + geometry rules",
+          "reason": "1 face region(s) detected; strongest confidence 81%. Confidence is not proof of unobstructed eyes, identity or safety.",
+          "improvement": "Use an unambiguous solo picture for the main photo. Inspect occlusions yourself; the detector does not classify sunglasses or verify identity."
+        },
+        {
+          "key": "background",
+          "points": 1.6,
+          "maximum": 5,
+          "source": "local pixels + explicit heuristic",
+          "reason": "Non-face edge density 46%. Low-weight texture proxy only; it does not understand objects or judge places.",
+          "improvement": "If detail competes with the subject, try a simpler background or different angle. This is optional presentation advice."
+        }
+      ],
+      "improvements": [
+        "Review detection and unknown safety or recency/permission checks. A missing detection is not a fact about the person.",
+        "Try soft window light or open shade to retain detail; avoid clipped highlights and crushed shadows.",
+        "Use the original camera file and move closer if the face is very small. Aim for at least 600px on the image short side and 160px across the face.",
+        "If detail competes with the subject, try a simpler background or different angle. This is optional presentation advice."
+      ],
+      "projection": "Address the largest measured losses first, then rerun. This experimental rubric is not calibrated to likes and cannot promise a score or dating outcome.",
+      "metrics": {
+        "width": 512,
+        "height": 512,
+        "sharpness": 1591.772,
+        "normalizedDetail": 0.496,
+        "contrast": 3208.369,
+        "highlightClipFraction": 0.5068359375,
+        "blackClipFraction": 0.005126953125,
+        "face": {
+          "x": 0.34765625,
+          "y": 0.154296875,
+          "width": 0.181640625,
+          "height": 0.181640625,
+          "confidence": 0.8086153268814087,
+          "visibleFraction": 1
+        },
+        "faceCount": 1,
+        "modelStatus": "ready",
+        "model": "BlazeFace short-range float16 v1 / MediaPipe Tasks Vision 1.4.0",
+        "patchSize": 64,
+        "backgroundEdgeDensity": 0.4614762931034483
+      },
+      "checks": {
+        "authenticity": "unknown",
+        "safety": "clear"
+      },
+      "limitations": [
+        "Photo quality only, never attractiveness, identity, personality or predicted likes.",
+        "Local BlazeFace detection locates face boxes and six keypoints; no embeddings, recognition, identity matching or sensitive attributes.",
+        "Safety, authenticity, recency, consent, sunglasses and other occlusions need human review. Expression and eye contact are not scored.",
+        "Clipping, normalized sharpness, crop and edge-density thresholds are design assumptions, not demographically validated measurements.",
+        "Detection errors, noise, textured scenes and editing affect scores. A small reference regression is not an accuracy or fairness study."
+      ],
+      "name": "reference-clipped-highlights.png",
+      "fixture": true
+    }
+  ],
+  "comparison": [
+    {
+      "name": "reference-original.png",
+      "score": 9.1,
+      "rank": null
+    },
+    {
+      "name": "reference-clipped-highlights.png",
+      "score": 7.5,
+      "rank": null
+    },
+    {
+      "name": "reference-blurred.png",
+      "score": 6.6,
+      "rank": null
+    }
+  ]
+}
